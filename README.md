@@ -1,6 +1,6 @@
 # Hi, I'm Haley 👋
 
-**AI Engineer based in the United States.** I'm a Computer Science student at the University of Central Florida (graduating May 2027) and an analyst at BNY, where I interned in summer 2026. I build agentic AI systems, and I like understanding each layer by building it myself.
+I'm a Computer Science student at the University of Central Florida (graduating May 2027) and an analyst at BNY.
 
 ## What I work on
 
@@ -18,8 +18,11 @@
 ## Tools & technologies
 
 **Languages:** Python, Java, C++, JavaScript/TypeScript, SQL
+
 **AI/ML:** Anthropic SDK, MCP, PyTorch, TensorFlow, TensorFlow.js, YOLO
+
 **Web/Backend:** React, Next.js, Spring Boot
+
 **Cloud/DevOps:** AWS, Azure, Docker, Kubernetes, Terraform
 
 I primarily use Python and Java, but I pick up new languages and skills quickly.
@@ -40,7 +43,7 @@ I primarily use Python and Java, but I pick up new languages and skills quickly.
 - 🤖 Exploring agent harnesses and agentic workflows
 - 📈 Experimenting with algorithmic trading ideas in Python
 
-## Let's connect
+## Let's connect!
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/haleybae/)
 - 📧 [haley.a.bae@gmail.com](mailto:haley.a.bae@gmail.com)
