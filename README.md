@@ -33,9 +33,8 @@ I primarily use Python and Java, but I pick up new languages and skills quickly.
 |---|---|---|
 | [harness](https://github.com/haleyabae22/harness) | Coding-agent harness with permissions, hooks, skills, subagents, MCP, plugins, and evals | Python |
 | [stock-agent](https://github.com/haleyabae22/stock-agent) | Agentic AI that downloads stock prices daily, toward signal detection and screening | Python |
-| [PersonalSite](https://github.com/haleyabae22/PersonalSite) | My personal website | TypeScript |
-| **Mantle** | Player tracking with computer vision | YOLO, PyTorch |
-| **SensAi** | Accessibility app, 🥉 3rd place at Knight Hacks VII | TensorFlow.js |
+| [Mantle](https://github.com/haleyabae22/Mantle) | Player tracking with computer vision | YOLO, PyTorch |
+| [SensAi]| Accessibility app, 🥉 3rd place at Knight Hacks VII | TensorFlow.js |
 
 ## Currently
 
