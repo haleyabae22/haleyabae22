@@ -1,6 +1,6 @@
 # Hi, I'm Haley 👋
 
-I'm a Computer Science student at the University of Central Florida (graduating May 2027) and an analyst at BNY.
+I am a Computer Science student at the Burnett Honors College in the University of Central Florida (graduating May 2027) and an incoming analyst at BNY.
 
 ## What I work on
 
